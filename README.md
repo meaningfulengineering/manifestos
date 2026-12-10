@@ -13,7 +13,7 @@ This repository holds the canonical, version-controlled editions of the **Meanin
 | **Desire-Driven Development Manifesto** (`v0.1`, English) | [`desire-driven-development/v0.1/en.md`](./desire-driven-development/v0.1/en.md) | `CC BY 4.0` |
 | **The Collective Computation Principle** (Companion Essay) | [`essays/collective-computation-principle.md`](./essays/collective-computation-principle.md) | `CC BY 4.0` |
 | **Governance, Ratification & Evolution** | [`GOVERNANCE.md`](./GOVERNANCE.md) | `CC BY 4.0` |
-| **Licensing & Patent Non-Assert Pledge** | [`LICENSING.md`](./LICENSING.md) | `CC BY 4.0` / `Apache-2.0` |
+| **Licensing Terms (`CC BY 4.0` / `Apache-2.0`)** | [`LICENSING.md`](./LICENSING.md) | `CC BY 4.0` / `Apache-2.0` |
 | **Revision & Review Audit Changelog** | [`CHANGELOG.md`](./CHANGELOG.md) | `CC BY 4.0` |
 
 ## Legal Disclosure & Stewardship
